@@ -1,146 +1,169 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AKUR BARU MEBEL | Toko Online</title>
-<meta name="description" content="AKUR BARU MEBEL menyediakan berbagai kebutuhan furnitur dan perabot rumah tangga.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AKUR BARU MEBEL | Toko Online Perabot Rumah Tangga</title>
+<meta name="description" content="AKUR BARU MEBEL menyediakan kursi, sofa, meja, lemari dan almari arsip kantor. Hubungi admin untuk harga dan stok.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;color:#202938;background:#f7f8fa;line-height:1.6}
-header{background:#101d35;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+body{font-family:Arial,sans-serif;color:#263238;background:#f7f5f0;line-height:1.6}
+header{background:#263b32;color:white;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
 .logo{font-size:21px;font-weight:bold;letter-spacing:1px}
-nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
-.hero{padding:65px 7%;background:linear-gradient(120deg,#142541,#344c70);color:white}
-.hero h1{font-size:clamp(30px,6vw,48px);max-width:650px;line-height:1.2}
-.hero p{margin:18px 0;max-width:550px;color:#e1e7f0}
-.btn{display:inline-block;background:#e6b95c;color:#17243a;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:bold}
-section{padding:45px 6%}
-.section-title{text-align:center;margin-bottom:28px}
-.section-title h2{font-size:27px;color:#142541}
-.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px}
-.category,.product{background:white;padding:20px;border-radius:10px;text-align:center;box-shadow:0 3px 14px #15243a10}
-.category{font-weight:bold;color:#263b5b}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.product-image{height:150px;border-radius:8px;background:linear-gradient(135deg,#e3e8ef,#c8d2df);display:grid;place-items:center;color:#52637b;font-size:42px;margin-bottom:14px}
-.product h3{font-size:17px;margin-bottom:7px}
-.product p{font-size:14px;color:#697586}
-.product .price{font-weight:bold;color:#172c4c;margin:12px 0}
-.info{background:#e9eef5;text-align:center}
-.info p{max-width:650px;margin:10px auto;color:#46556a}
-footer{background:#101d35;color:#dce4ef;padding:28px 6%;text-align:center;font-size:14px}
-@media(max-width:600px){header{justify-content:center}nav a{margin:0 7px}.hero{padding:48px 6%}}
+nav a{color:white;text-decoration:none;margin-left:14px;font-size:14px}
+.hero{padding:65px 7%;background:linear-gradient(135deg,#344f42,#a17c53);color:white}
+.hero h1{font-size:clamp(28px,5vw,44px);max-width:650px;line-height:1.2}
+.hero p{margin:16px 0;max-width:600px}
+.btn{display:inline-block;background:#e9bd79;color:#263b32;padding:12px 20px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:10px}
+section{padding:42px 6%}
+.heading{text-align:center;margin-bottom:25px}
+.heading h2{font-size:27px;color:#344f42}
+.categories,.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.category,.product{background:white;border-radius:12px;padding:20px;box-shadow:0 3px 14px #00000012}
+.category{text-align:center;font-weight:bold;color:#344f42}
+.product h3{font-size:19px;margin:12px 0 6px;color:#344f42}
+.product p{font-size:14px;margin:5px 0}
+.product-image{height:150px;background:#eee8dc;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:48px}
+.code{font-size:13px;color:#8a6845;font-weight:bold}
+.price{font-weight:bold;color:#344f42;margin-top:10px}
+.stock{font-size:13px;color:#a05b26;background:#fff4e7;padding:9px;border-radius:6px;margin-top:10px}
+.product a{display:block;text-align:center;background:#344f42;color:white;padding:10px;border-radius:6px;text-decoration:none;margin-top:12px}
+.info{background:#e9eee8;text-align:center}
+.info p{max-width:750px;margin:10px auto}
+footer{background:#263b32;color:white;text-align:center;padding:25px 10px;font-size:14px}
+@media(max-width:600px){header{display:block}nav{margin-top:12px}nav a{margin:0 10px 0 0}.hero{padding:48px 7%}}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="logo">AKUR BARU MEBEL</div>
-    <nav>
-        <a href="#beranda">Beranda</a>
-            <a href="#kategori">Kategori</a>
-                <a href="#produk">Produk</a>
-                    <a href="#kontak">Kontak</a>
-                      </nav>
-                      </header>
+<div class="logo">AKUR BARU MEBEL</div>
+<nav>
+<a href="#beranda">Beranda</a>
+<a href="#kategori">Kategori</a>
+<a href="#produk">Produk</a>
+<a href="#kontak">Kontak</a>
+</nav>
+</header>
 
-                      <main>
-                      <section class="hero" id="beranda">
-                        <h1>Lengkapi Rumah Anda Bersama AKUR BARU MEBEL</h1>
-                          <p>Temukan berbagai pilihan furnitur dan perabot rumah tangga. Belanja lebih mudah, praktis, dan nyaman dari rumah.</p>
-                            <a class="btn" href="#produk">Lihat Katalog Produk</a>
-                            </section>
+<main>
+<section class="hero" id="beranda">
+<h1>Lengkapi Rumah Anda Bersama AKUR BARU MEBEL</h1>
+<p>Temukan berbagai pilihan furnitur dan perabot rumah tangga. Belanja lebih mudah, praktis, dan nyaman melalui layanan online kami.</p>
+<a class="btn" href="#produk">Jelajahi Katalog Produk</a>
+</section>
 
-                            <section id="kategori">
-                              <div class="section-title">
-                                  <h2>Kategori Produk</h2>
-                                      <p>Pilihan kebutuhan rumah tangga Anda</p>
-                                        </div>
-                                          <div class="categories">
-                                              <div class="category">🪑 Kursi</div>
-                                                  <div class="category">🛋️ Sofa</div>
-                                                      <div class="category">🪵 Meja</div>
-                                                          <div class="category">🗄️ Lemari</div>
-                                                              <div class="category">🏠 Perabot Rumah</div>
-                                                                </div>
-                                                                </section>
+<section id="kategori">
+<div class="heading">
+<h2>Kategori Produk</h2>
+<p>Pilih kebutuhan furnitur sesuai kebutuhan Anda.</p>
+</div>
+<div class="categories">
+<div class="category">🪑 Kursi</div>
+<div class="category">🛋️ Sofa</div>
+<div class="category">🪑 Meja</div>
+<div class="category">🚪 Lemari</div>
+<div class="category">🗄️ Almari Arsip / Kantor</div>
+<div class="category">🏠 Perabot Rumah Tangga</div>
+</div>
+</section>
 
-                                                                <section id="produk">
-                                                                  <div class="section-title">
-                                                                      <h2>Katalog Produk</h2>
-                                                                          <p>Beberapa contoh kategori produk toko kami</p>
-                                                                            </div>
-                                                                              <div class="products">
-                                                                                  
+<section id="produk">
+<div class="heading">
+<h2>Katalog Produk</h2>
+<p>Pilih produk dan catat kode produk saat menghubungi admin.</p>
+</div>
+<div class="products">
+
 <article class="product">
-  <div class="product-image">
-    <img src="IMG-20261031-WA0231.jpg"
-         alt="Kursi Napolly BIG N-232"
-         style="width:100%;height:150px;object-fit:contain;border-radius:8px;">
-  </div>
-  <h3>Kursi Napolly BIG N-232</h3>
-  <p>Kursi plastik berkualitas, kuat dan nyaman.</p>
-  <p>Ukuran: 47 x 53 x 88 cm</p>
-  <p>Beban maksimal: 150 kg</p>
-  <p>Warna: Jati, cokelat, merah, biru, hijau.</p>
-  <div class="price">Rp115.000 / unit</div><a href="https://wa.me/6288214202909?text=Saya%20ingin%20memesan%20Kursi%20Napolly%20BIG%20N-232%20harga%20Rp115.000"
-target="_blank"
-style="display:block;background:#25D366;color:white;padding:12px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:12px;">
-PESAN VIA WHATSAPP
-  </a>
+<div class="product-image">🪑</div>
+<div class="code">KRS-N232</div>
+<h3>Kursi Napolly N-232</h3>
+<p>Kursi plastik untuk rumah, acara, dan kebutuhan usaha.</p>
+<p><b>Motif / warna:</b> M01, M02, M03, M04, dan seterusnya.</p>
+<p class="price">Harga sama untuk model dan seri yang sama.</p>
+<div class="stock">Stok berjalan. Ketersediaan motif dan warna wajib dikonfirmasi kepada admin.</div>
+<a href="#" onclick="pesan('Kursi Napolly N-232 - pilih kode motif M01/M02/M03')">Tanyakan Produk</a>
 </article>
 
-                                                                                      
-                                                                                             
-                                                                                            
-                                                                                                       
-                                                                                                    
-                                                                                                                  <article class="product">
-                                                                                                                        <div class="product-image">🛋️</div>
-                                                                                                                              <h3>Sofa</h3>
-                                                                                                                                    <p>Pilihan sofa untuk ruang keluarga.</p>
-                                                                                                                                          <div class="price">Hubungi untuk harga</div>
-                                                                                                                                              </article>
-                                                                                                                                                  <article class="product">
-                                                                                                                                                        <div class="product-image">🪵</div>
-                                                                                                                                                              <h3>Meja Rumah Tangga</h3>
-                                                                                                                                                                    <p>Beragam pilihan meja untuk kebutuhan rumah.</p>
-                                                                                                                                                                          <div class="price">Hubungi untuk harga</div>
-                                                                                                                                                                              </article>
-                                                                                                                                                                                  <article class="product">
-                                                                                                                                                                                        <div class="product-image">🗄️</div>
-                                                                                                                                                                                              <h3>Lemari</h3>
-                                                                                                                                                                                                    <p>Solusi penyimpanan perlengkapan rumah.</p>
-                                                                                                                                                                                                          <div class="price">Hubungi untuk harga</div>
-                                                                                                                                                                                                              </article>
-                                                                                                                                                                                                                </div>
-                                                                                                                                                                                                                </section>
+<article class="product">
+<div class="product-image">🛋️</div>
+<div class="code">SOF-001</div>
+<h3>Sofa</h3>
+<p>Berbagai pilihan model, ukuran, warna, dan motif sofa.</p>
+<p class="price">Hubungi admin untuk harga.</p>
+<div class="stock">Stok dan pilihan warna dikonfirmasi kepada admin.</div>
+<a href="#" onclick="pesan('Sofa - mohon kirim pilihan model dan warna')">Tanyakan Produk</a>
+</article>
 
-                                                                                                                                                                                                                <section class="info">
-                                                                                                                                                                                                                  <div class="section-title">
-                                                                                                                                                                                                                      <h2>Belanja Mudah dan Praktis</h2>
-                                                                                                                                                                                                                        </div>
-                                                                                                                                                                                                                          <p>AKUR BARU MEBEL melayani pemesanan online, pengiriman barang, dan pengambilan langsung berdasarkan janji terlebih dahulu.</p>
-                                                                                                                                                                                                                          </section>
+<article class="product">
+<div class="product-image">🪑</div>
+<div class="code">MJA-001</div>
+<h3>Meja Rumah Tangga</h3>
+<p>Beragam pilihan meja untuk kebutuhan rumah dan usaha.</p>
+<p class="price">Hubungi admin untuk harga.</p>
+<div class="stock">Konfirmasi model dan ketersediaan kepada admin.</div>
+<a href="#" onclick="pesan('Meja Rumah Tangga - mohon informasi model dan harga')">Tanyakan Produk</a>
+</article>
 
-                                                                                                                                                                                                                          <section id="kontak">
-                                                                                                                                                                                                                            <div class="section-title">
-                                                                                                                                                                                                                                <h2>Hubungi Kami</h2>
-                                                                                                                                                                                                                                    <p>Silakan hubungi toko untuk informasi produk, harga, dan pemesanan.</p>
-                                                                                                                                                                                                                                      </div>
-                                                                                                                                                                                                                                        <div style="text-align:center">
-                                                                                                                                                                                                                                            <a class="btn" href="mailto:">Hubungi Toko</a>
-                                                                                                                                                                                                                                              </div>
-                                                                                                                                                                                                                                              </section>
-                                                                                                                                                                                                                                              </main>
+<article class="product">
+<div class="product-image">🚪</div>
+<div class="code">LMR-001</div>
+<h3>Lemari Rumah Tangga</h3>
+<p>Pilihan lemari untuk penyimpanan pakaian dan perlengkapan rumah.</p>
+<p class="price">Hubungi admin untuk harga.</p>
+<div class="stock">Konfirmasi model dan stok kepada admin.</div>
+<a href="#" onclick="pesan('Lemari Rumah Tangga - mohon informasi model dan harga')">Tanyakan Produk</a>
+</article>
 
-                                                                                                                                                                                                                                              <footer>
-                                                                                                                                                                                                                                                <strong>AKUR BARU MEBEL</strong>
-                                                                                                                                                                                                                                                  <p>Toko Online Perabot Rumah Tangga</p>
-                                                                                                                                                                                                                                                    <p>© 2026 AKUR BARU MEBEL. Hak cipta dilindungi.</p>
-                                                                                                                                                                                                                                                    </footer>
+<article class="product">
+<div class="product-image">🗄️</div>
+<div class="code">ARS-001</div>
+<h3>Almari Arsip / Kantor</h3>
+<p>Solusi penyimpanan dokumen dan perlengkapan kantor.</p>
+<p class="price">Hubungi admin untuk harga.</p>
+<div class="stock">Konfirmasi ukuran, model, dan stok kepada admin.</div>
+<a href="#" onclick="pesan('Almari Arsip/Kantor - mohon informasi model dan harga')">Tanyakan Produk</a>
+</article>
 
-                                                                                                                                                                                                                                                    </body>
-                                                                                                                                                                                                                                                    </html>
-                                                                                                                                                                                                                                                    
+</div>
+</section>
+
+<section class="info">
+<div class="heading">
+<h2>Informasi Pemesanan</h2>
+</div>
+<p>Setiap produk memiliki kode tersendiri untuk memudahkan pemesanan. Untuk produk dengan model sama tetapi motif atau warna berbeda, gunakan kode motif masing-masing.</p>
+<p>Harga, stok, pilihan motif, dan biaya pengiriman akan dikonfirmasi admin sebelum pesanan diproses.</p>
+<p><b>Pengiriman tersedia dan pengambilan langsung dapat dilakukan berdasarkan janji terlebih dahulu.</b></p>
+</section>
+
+<section id="kontak">
+<div class="heading">
+<h2>Hubungi AKUR BARU MEBEL</h2>
+<p>Silakan hubungi admin untuk katalog lengkap, harga, stok, dan pemesanan.</p>
+<a class="btn" href="#" onclick="pesan('Halo AKUR BARU MEBEL, saya ingin bertanya tentang produk.')">Hubungi Admin WhatsApp</a>
+</div>
+</section>
+</main>
+
+<footer>
+<strong>AKUR BARU MEBEL</strong>
+<p>Toko Online Perabot Rumah Tangga</p>
+<p>© 2026 AKUR BARU MEBEL. Hak cipta dilindungi.</p>
+</footer>
+
+<script>
+const NOMOR_WA = "6282327867198";
+function pesan(produk){
+ const nomor=NOMOR_WA.replace(/\D/g,"");
+ if(nomor==="GANTIDENGANNOMORWA"){
+  alert("Nomor WhatsApp admin perlu diatur terlebih dahulu.");
+  return;
+ }
+ const url="https://wa.me/"+nomor+"?text="+encodeURIComponent("Halo AKUR BARU MEBEL, saya ingin bertanya tentang: "+produk);
+ window.open(url,"_blank");
+}
+</script>
+</body>
+</html>
